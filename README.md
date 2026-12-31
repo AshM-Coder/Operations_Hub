@@ -16,7 +16,7 @@ I built it to compare 2 ways of finding operational problems that are, automated
 | Area | Automated Check|
 |---|---|
 |Tasks| - Overdue tasks <br>- Tasks assigned to people who have left|
-|Software| - Tools with no owner <br>- Tools owned by people who have left <br>- Tools unused for over sixty days <br>- More seats than team mebers|
+|Software| - Tools with no owner <br>- Tools owned by people who have left <br>- Tools unused for over sixty days|
 |Vendors|- Deadlines for renewal missed or due within 30 days|
 |People|- New joiners with no assigned managers or no preparation task <br>- People whose managers have left|
 
@@ -39,6 +39,11 @@ However, they only picked up on things they had specifically been designed to ch
 For example, seat numbers weren't included in the rules, so the excess seats went unnoticed. 
 Similarly, Tomás's laptop and Daniel's access removal both had assigned owners and dates, but the rules didn't check whether those dates matched Tomás's start date or Daniel's leaving date. 
 The Meetlark and Callnest overlap was also harder to catch because their intended uses were described differently, meaning it required some judgement rather than a straightforward rule-based check.
+
+## Limitations
+- **Small synthetic dataset:** results are a demonstration and may not reflect real company data.
+- **Potential bias:** Claude helped create the data and planted problems, which may have favoured its audit.
+- **Single run:** the Claude audit was run once, so results may vary.
 
 ## Run it yourself
 You need a free Notion account and Python 3.9 or later.
