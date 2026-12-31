@@ -1,0 +1,430 @@
+{
+ "People": [
+  {
+   "End date": "",
+   "Start date": "2027-03-01",
+   "Tasks": "",
+   "Office": "Luxembourg",
+   "Role": "Computational biologist",
+   "Status": "Starting",
+   "Manager": "Daniel Osei",
+   "Software": "",
+   "Team": "Science",
+   "Name": "Tomás Leite"
+  },
+  {
+   "End date": "",
+   "Start date": "2027-02-15",
+   "Tasks": "",
+   "Office": "London",
+   "Role": "Machine learning engineer",
+   "Status": "Starting",
+   "Manager": "Luca Brandt",
+   "Software": "",
+   "Team": "Engineering",
+   "Name": "Maya Okafor"
+  },
+  {
+   "End date": "",
+   "Start date": "2027-02-08",
+   "Tasks": "",
+   "Office": "London",
+   "Role": "Sales development representative",
+   "Status": "Starting",
+   "Manager": "",
+   "Software": "",
+   "Team": "Sales",
+   "Name": "Erin Walsh"
+  },
+  {
+   "End date": "",
+   "Start date": "2026-07-06",
+   "Tasks": "Renew office insurance, Quarterly budget review",
+   "Office": "London",
+   "Role": "Finance associate",
+   "Status": "Active",
+   "Manager": "Amara Cole",
+   "Software": "Callnest, PeoplePath HR",
+   "Team": "Operations",
+   "Name": "Ravi Shah"
+  },
+  {
+   "End date": "",
+   "Start date": "2027-01-11",
+   "Tasks": "Order lab consumables",
+   "Office": "London",
+   "Role": "Research associate",
+   "Status": "Active",
+   "Manager": "Sofia Renn",
+   "Software": "",
+   "Team": "Science",
+   "Name": "Noah Keller"
+  },
+  {
+   "End date": "",
+   "Start date": "2026-02-02",
+   "Tasks": "Draft conference abstract",
+   "Office": "Luxembourg",
+   "Role": "Computational biologist",
+   "Status": "Active",
+   "Manager": "Sofia Renn",
+   "Software": "",
+   "Team": "Science",
+   "Name": "Joel Petit"
+  },
+  {
+   "End date": "",
+   "Start date": "2025-10-06",
+   "Tasks": "",
+   "Office": "Luxembourg",
+   "Role": "Machine learning engineer",
+   "Status": "Active",
+   "Manager": "Luca Brandt",
+   "Software": "",
+   "Team": "Engineering",
+   "Name": "Hana Mori"
+  },
+  {
+   "End date": "2027-01-15",
+   "Start date": "2025-06-02",
+   "Tasks": "Update code review rules",
+   "Office": "London",
+   "Role": "Software engineer",
+   "Status": "Left",
+   "Manager": "Luca Brandt",
+   "Software": "Codeharbour Repos",
+   "Team": "Engineering",
+   "Name": "Daniel Osei"
+  },
+  {
+   "End date": "",
+   "Start date": "2024-09-02",
+   "Tasks": "",
+   "Office": "London",
+   "Role": "Head of Science",
+   "Status": "Active",
+   "Manager": "Ines Duarte",
+   "Software": "Benchfold Notebook, Gene Atlas",
+   "Team": "Science",
+   "Name": "Sofia Renn"
+  },
+  {
+   "End date": "",
+   "Start date": "2024-05-06",
+   "Tasks": "Remove Daniel Osei's account access",
+   "Office": "Luxembourg",
+   "Role": "Head of Engineering",
+   "Status": "Active",
+   "Manager": "Ines Duarte",
+   "Software": "Cloudspan Compute",
+   "Team": "Engineering",
+   "Name": "Luca Brandt"
+  },
+  {
+   "End date": "",
+   "Start date": "2025-03-03",
+   "Tasks": "Set up Erin Walsh's laptop, Write Erin Walsh's first-week plan, Set up Tomás Leite's laptop, Publish holiday policy",
+   "Office": "London",
+   "Role": "Chief of Staff",
+   "Status": "Active",
+   "Manager": "Ines Duarte",
+   "Software": "Inkwell Wiki, Meetlark Rooms, Quillmark Sign",
+   "Team": "Operations",
+   "Name": "Amara Cole"
+  },
+  {
+   "End date": "",
+   "Start date": "2024-01-08",
+   "Tasks": "Prepare board update",
+   "Office": "Luxembourg",
+   "Role": "CEO",
+   "Status": "Active",
+   "Manager": "",
+   "Software": "",
+   "Team": "Leadership",
+   "Name": "Ines Duarte"
+  }
+ ],
+ "Vendors": [
+  {
+   "Category": "Lab data",
+   "Monthly spend": 600,
+   "Auto-renews": true,
+   "Notice days": 30,
+   "Software": "Gene Atlas",
+   "Notice deadline": "2027-09-15",
+   "Contract end": "2027-10-15",
+   "Vendor": "Atlasgrid"
+  },
+  {
+   "Category": "Workspace",
+   "Monthly spend": 99,
+   "Auto-renews": true,
+   "Notice days": 30,
+   "Software": "Taskfern Boards",
+   "Notice deadline": "2027-12-01",
+   "Contract end": "2027-12-31",
+   "Vendor": "Taskfern"
+  },
+  {
+   "Category": "Legal",
+   "Monthly spend": 40,
+   "Auto-renews": true,
+   "Notice days": 30,
+   "Software": "Quillmark Sign",
+   "Notice deadline": "2027-05-31",
+   "Contract end": "2027-06-30",
+   "Vendor": "Quillmark"
+  },
+  {
+   "Category": "HR",
+   "Monthly spend": 66,
+   "Auto-renews": true,
+   "Notice days": 60,
+   "Software": "PeoplePath HR",
+   "Notice deadline": "2027-07-02",
+   "Contract end": "2027-08-31",
+   "Vendor": "PeoplePath"
+  },
+  {
+   "Category": "Communication",
+   "Monthly spend": 28,
+   "Auto-renews": true,
+   "Notice days": 30,
+   "Software": "Callnest",
+   "Notice deadline": "2027-10-01",
+   "Contract end": "2027-10-31",
+   "Vendor": "Callnest"
+  },
+  {
+   "Category": "Communication",
+   "Monthly spend": 110,
+   "Auto-renews": true,
+   "Notice days": 30,
+   "Software": "Meetlark Rooms",
+   "Notice deadline": "2027-10-31",
+   "Contract end": "2027-11-30",
+   "Vendor": "Meetlark"
+  },
+  {
+   "Category": "Lab data",
+   "Monthly spend": 180,
+   "Auto-renews": false,
+   "Notice days": 30,
+   "Software": "Benchfold Notebook",
+   "Notice deadline": "2026-12-01",
+   "Contract end": "2026-12-31",
+   "Vendor": "Benchfold"
+  },
+  {
+   "Category": "Workspace",
+   "Monthly spend": 88,
+   "Auto-renews": true,
+   "Notice days": 30,
+   "Software": "Inkwell Wiki",
+   "Notice deadline": "2027-02-08",
+   "Contract end": "2027-03-10",
+   "Vendor": "Inkwell Docs"
+  },
+  {
+   "Category": "Engineering",
+   "Monthly spend": 45,
+   "Auto-renews": true,
+   "Notice days": 30,
+   "Software": "Codeharbour Repos",
+   "Notice deadline": "2027-08-31",
+   "Contract end": "2027-09-30",
+   "Vendor": "Codeharbour"
+  },
+  {
+   "Category": "Cloud",
+   "Monthly spend": 360,
+   "Auto-renews": true,
+   "Notice days": 60,
+   "Software": "Cloudspan Compute",
+   "Notice deadline": "2027-01-30",
+   "Contract end": "2027-03-31",
+   "Vendor": "Cloudspan"
+  }
+ ],
+ "Software": [
+  {
+   "Owner": "Sofia Renn",
+   "Seats": 10,
+   "Monthly cost": 600,
+   "Used for": "Gene expression data",
+   "Last used": "2027-01-30",
+   "Vendor": "Atlasgrid",
+   "Cost per seat": 60,
+   "Team": "Science",
+   "Tool": "Gene Atlas"
+  },
+  {
+   "Owner": "",
+   "Seats": 11,
+   "Monthly cost": 99,
+   "Used for": "Project tracking",
+   "Last used": "2027-01-31",
+   "Vendor": "Taskfern",
+   "Cost per seat": 9,
+   "Team": "Everyone",
+   "Tool": "Taskfern Boards"
+  },
+  {
+   "Owner": "Amara Cole",
+   "Seats": 2,
+   "Monthly cost": 40,
+   "Used for": "Signing contracts",
+   "Last used": "2026-09-14",
+   "Vendor": "Quillmark",
+   "Cost per seat": 20,
+   "Team": "Operations",
+   "Tool": "Quillmark Sign"
+  },
+  {
+   "Owner": "Ravi Shah",
+   "Seats": 11,
+   "Monthly cost": 66,
+   "Used for": "Leave and payroll",
+   "Last used": "2027-01-28",
+   "Vendor": "PeoplePath",
+   "Cost per seat": 6,
+   "Team": "Everyone",
+   "Tool": "PeoplePath HR"
+  },
+  {
+   "Owner": "Ravi Shah",
+   "Seats": 2,
+   "Monthly cost": 28,
+   "Used for": "Online meetings",
+   "Last used": "2027-01-20",
+   "Vendor": "Callnest",
+   "Cost per seat": 14,
+   "Team": "Operations",
+   "Tool": "Callnest"
+  },
+  {
+   "Owner": "Amara Cole",
+   "Seats": 11,
+   "Monthly cost": 110,
+   "Used for": "Video calls",
+   "Last used": "2027-01-31",
+   "Vendor": "Meetlark",
+   "Cost per seat": 10,
+   "Team": "Everyone",
+   "Tool": "Meetlark Rooms"
+  },
+  {
+   "Owner": "Sofia Renn",
+   "Seats": 4,
+   "Monthly cost": 180,
+   "Used for": "Lab notebook",
+   "Last used": "2027-01-29",
+   "Vendor": "Benchfold",
+   "Cost per seat": 45,
+   "Team": "Science",
+   "Tool": "Benchfold Notebook"
+  },
+  {
+   "Owner": "Amara Cole",
+   "Seats": 11,
+   "Monthly cost": 88,
+   "Used for": "Company documents",
+   "Last used": "2027-01-31",
+   "Vendor": "Inkwell Docs",
+   "Cost per seat": 8,
+   "Team": "Everyone",
+   "Tool": "Inkwell Wiki"
+  },
+  {
+   "Owner": "Daniel Osei",
+   "Seats": 3,
+   "Monthly cost": 45,
+   "Used for": "Code storage",
+   "Last used": "2027-01-31",
+   "Vendor": "Codeharbour",
+   "Cost per seat": 15,
+   "Team": "Engineering",
+   "Tool": "Codeharbour Repos"
+  },
+  {
+   "Owner": "Luca Brandt",
+   "Seats": 3,
+   "Monthly cost": 360,
+   "Used for": "Cloud computing",
+   "Last used": "2027-01-31",
+   "Vendor": "Cloudspan",
+   "Cost per seat": 120,
+   "Team": "Engineering",
+   "Tool": "Cloudspan Compute"
+  }
+ ],
+ "Tasks": [
+  {
+   "Due": "2027-01-18",
+   "Status": "Done",
+   "Owner": "Amara Cole",
+   "Task": "Publish holiday policy"
+  },
+  {
+   "Due": "2027-02-24",
+   "Status": "In progress",
+   "Owner": "Joel Petit",
+   "Task": "Draft conference abstract"
+  },
+  {
+   "Due": "2027-01-29",
+   "Status": "Done",
+   "Owner": "Noah Keller",
+   "Task": "Order lab consumables"
+  },
+  {
+   "Due": "2027-03-08",
+   "Status": "To do",
+   "Owner": "Amara Cole",
+   "Task": "Set up Tomás Leite's laptop"
+  },
+  {
+   "Due": "2027-02-17",
+   "Status": "To do",
+   "Owner": "Ravi Shah",
+   "Task": "Quarterly budget review"
+  },
+  {
+   "Due": "2027-02-10",
+   "Status": "In progress",
+   "Owner": "Ines Duarte",
+   "Task": "Prepare board update"
+  },
+  {
+   "Due": "2027-02-12",
+   "Status": "In progress",
+   "Owner": "Daniel Osei",
+   "Task": "Update code review rules"
+  },
+  {
+   "Due": "2027-02-19",
+   "Status": "To do",
+   "Owner": "Luca Brandt",
+   "Task": "Remove Daniel Osei's account access"
+  },
+  {
+   "Due": "2027-02-05",
+   "Status": "In progress",
+   "Owner": "Amara Cole",
+   "Task": "Set up Erin Walsh's laptop"
+  },
+  {
+   "Due": "2027-02-03",
+   "Status": "To do",
+   "Owner": "Amara Cole",
+   "Task": "Write Erin Walsh's first-week plan"
+  },
+  {
+   "Due": "2027-01-22",
+   "Status": "To do",
+   "Owner": "Ravi Shah",
+   "Task": "Renew office insurance"
+  }
+ ]
+}

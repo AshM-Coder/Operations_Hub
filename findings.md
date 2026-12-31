@@ -1,0 +1,11 @@
+- Task overdue: Renew office insurance was due 2027-01-22
+- Owner has left: Codeharbour Repos still belongs to Daniel Osei
+- No owner: Taskfern Boards
+- Not used for 140 days: Quillmark Sign
+- Notice deadline missed: Benchfold was 2026-12-01
+- Notice deadline coming up: Inkwell Docs is 2027-02-08
+- Notice deadline missed: Cloudspan was 2027-01-30
+- Task owner has left: Update code review rules is assigned to Daniel Osei
+- New joiner has no manager: Erin Walsh starts 2027-02-08
+- Manager has left: Tomás Leite reports to Daniel Osei
+- Nothing prepared for new joiner: Maya Okafor starts 2027-02-15
